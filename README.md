@@ -148,6 +148,12 @@ The default is to enable the default features of RustFFT.
 See the [RustFFT documentation](https://docs.rs/rustfft/latest/rustfft/#feature-flags)
 for more details.
 
+## Contributing
+Bug fixes and small changes can go straight to a pull request.
+For anything larger, open an issue first and wait for a reply from the maintainer before writing the code.
+A larger pull request without that discussion is closed.
+See the [contribution guidelines](https://github.com/HEnquist/realfft/blob/master/CONTRIBUTING.md).
+
 ## Versions
 - 3.5.1
   - Add the missing license file.
